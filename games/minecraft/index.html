@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="windows-1252">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minecraft</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #0f0e0c; color: #e8e6e1;
+      font: 15px/1.5 system-ui, sans-serif; }
+    #boot { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+  </style>
+</head>
+<body>
+  <div id="boot">Loading Minecraft&hellip;</div>
+  <script>
+    (function () {
+      var boot = document.getElementById("boot");
+      if (!("serviceWorker" in navigator)) {
+        boot.textContent = "Service workers are unavailable.";
+        return;
+      }
+      if (navigator.serviceWorker.controller) return;
+      navigator.serviceWorker.register("sw.js", { scope: "./" })
+        .then(function () { return navigator.serviceWorker.ready; })
+        .then(function () {
+          if (!sessionStorage.getItem("minecraft-sw-reloaded")) {
+            sessionStorage.setItem("minecraft-sw-reloaded", "1");
+            location.reload();
+          }
+        })
+        .catch(function (e) {
+          console.error("[minecraft-sw]", e);
+          boot.textContent = "Failed to start Minecraft.";
+        });
+    })();
+  </script>
+</body>
+</html>
