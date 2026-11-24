@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script id="site-file-merger-config">
+window.fileMergerConfig = { basePath: '', files: [{"name":"radical-red.gba","parts":2}] };
+</script>
+<script src="../../merge.js"></script>
+
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Radical Red (GBA)</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #000;
+            overflow: hidden;
+        }
+
+        #game-container {
+            width: 100vw;
+            height: 100vh;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="game-container"></div>
+
+    <script>
+        window.EJS_player = '#game-container';
+        window.EJS_core = 'gba';
+        window.EJS_gameUrl = 'radical-red.gba';
+        window.EJS_pathtodata = 'data/';
+    </script>
+
+    <script src="data/loader.js"></script>
+
+</body>
+</html>
