@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script id="site-file-merger-config">
+window.fileMergerConfig = { basePath: '', files: [{"name":"Build/WEB1.2.1.data.unityweb","parts":2}] };
+</script>
+<script src="../../merge.js"></script>
+
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Slope</title>
+  <script src="TemplateData/UnityProgress.js"></script>
+  <script src="Build/UnityLoader.js"></script>
+  <style>
+    html, body { margin: 0; padding: 0; background: #000; overflow: hidden; height: 100%; width: 100%; }
+    #gameContainer { width: 100vw; height: 100vh; }
+  </style>
+</head>
+<body>
+  <div class="webgl-content">
+    <div id="gameContainer"></div>
+  </div>
+  <script>
+            window.onload = function () {
+      Promise.all([
+        Promise.resolve("Build/WEB1.2.1.data.unityweb")
+      ]).then(([dataUrl]) => {
+        let json = {
+          companyName: "Slope Plus",
+          productName: "Slope Plus",
+          dataUrl: dataUrl,
+          wasmCodeUrl: "Build/WEB1.2.1.wasm.code.unityweb",
+          wasmFrameworkUrl: "Build/WEB1.2.1.wasm.framework.unityweb",
+          TOTAL_MEMORY: 268435456,
+          graphicsAPI: ["WebGL 2.0", "WebGL 1.0"],
+          webglContextAttributes: {
+            preserveDrawingBuffer: false
+          },
+          splashScreenStyle: "Dark",
+          backgroundColor: "#000000"
+        }
+        let blob = new Blob([JSON.stringify(json)], {
+          type: 'application/json'
+        });
+        let blobUrl = URL.createObjectURL(blob);
+        UnityLoader.instantiate("gameContainer", json, {
+          onProgress: UnityProgress,
+          url: blobUrl
+        });
+      });
+    };
+  </script>
+</body>
+</html>
