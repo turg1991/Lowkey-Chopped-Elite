@@ -22,7 +22,7 @@ const TMDB_TOKEN = 'eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI1M2Q0N2VjMzlmZDc4YWFmNGQ0YmN
             { n: "Sonic CD", d: "Sega", i: "/images/soniccd.png", u: "/games/soniccd/index.html" },
             { n: "Celeste", d: "Maddy Makes Games", i: "/images/celeste.png", u: "/games/celeste/index.html" },
             { n: "Superhot", d: "SUPERHOT Team", i: "/images/superhot.png", u: "/games/superhot/index.html" },
-            { n: "Deltarune", d: "Toby Fox", i: "/images/deltarune.png", u: "/games/deltarune/index.html" },
+            { n: "Deltarune", d: "Toby Fox", i: "/images/deltarune.png", u: "/games/deltarune/index.html?v=2" },
             { n: "Five Nights At Freddy's", d: "Scott Cawthon", i: "/images/fnaf1.png", u: "/games/fnaf/index.html" },
             { n: "Drive Mad", d: "Martin Magni", i: "/images/drivemad.png", u: "/games/drivemad/index.html" },
             { n: "Brotato", d: "Blobfish", i: "/images/brotato.png", u: "/games/brotato/index.html" },
@@ -100,7 +100,7 @@ const TMDB_TOKEN = 'eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI1M2Q0N2VjMzlmZDc4YWFmNGQ0YmN
             { n: "Tomb of the Mask", d: "Happymagenta", i: "/images/tombofthemask.png", u: "/games/tombofthemask/index.html" },
             { n: "Undertale Yellow", d: "Team UTY", i: "/images/undertaleyellow.png?v=13", u: "/games/undertaleyellow/index.html?v=2" },
             { n: "WaveDash", d: "", i: "/images/wavedash.png", u: "/games/wavedash/index.html" },
-            { n: "YoHoHo.io", d: "", i: "/images/yohoho.io.png", u: "/games/yohoho.io/index.html" },
+            { n: "YoHoHo.io", d: "", i: "/images/yohoho.io.png", u: "/games/yohoho.io/index.html?v=2" },
             { n: "Bloons TD 5", d: "", i: "/images/btd5.png", u: "/games/btd5/index.html" },
             { n: "Flood Runner 4", d: "", i: "/images/floodrunner4.png", u: "/games/floodrunner4/index.html" },
             { n: "Fancy Pants Adventures World 1", d: "Kongregate", i: "/images/fpa1.png", u: "/games/fpa1/index.html" },
@@ -118,7 +118,7 @@ const TMDB_TOKEN = 'eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI1M2Q0N2VjMzlmZDc4YWFmNGQ0YmN
             { n: "Slope", d: "", i: "/images/slope.png", u: "/games/slope/index.html" },
             { n: "Super Mario 63", d: "Runouw", i: "/images/supermario63.png", u: "/games/supermario63/index.html" },
             { n: "Omori", d: "OMOCAT", i: "/images/omori.png", u: "/games/omori/index.html" },
-            { n: "Deltatraveler", d: "", i: "/images/deltatraveler.png", u: "/games/deltatraveler/index.html" },
+            { n: "Deltatraveler", d: "", i: "/images/deltatraveler.png", u: "/games/deltatraveler/index.html?v=4" },
         ];
 
         const appList = [
