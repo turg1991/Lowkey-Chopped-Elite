@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+<script id="site-file-merger-config">
+window.fileMergerConfig = { basePath: '', files: [{"name":"Build/DELTATRAVELER.data.unityweb","parts":8}] };
+</script>
+<script src="../../merge.js"></script>
+
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Unity WebGL Player | DELTATRAVELER</title>
+    <style>
+      html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000; overflow: hidden; }
+      body { display: flex; align-items: center; justify-content: center; }
+      #unity-container {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        max-width: calc(100vh * 4 / 3);
+        max-height: calc(100vw * 3 / 4);
+        aspect-ratio: 4 / 3;
+      }
+      #unity-canvas { display: block; width: 100%; height: 100%; background: #000; }
+    </style>
+  </head>
+  <body>
+    <div id="unity-container"><canvas id="unity-canvas" width=640 height=480></canvas></div>
+    <script src="Build/DELTATRAVELER.loader.js"></script>
+    <script>
+      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+        // Mobile device style: fill the whole browser client area with the game canvas:
+        var meta = document.createElement('meta');
+        meta.name = 'viewport';
+        meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';
+        document.getElementsByTagName('head')[0].appendChild(meta);
+
+        // The responsive 4:3 container already fills the viewport on any screen.
+      }
+
+      createUnityInstance(document.querySelector("#unity-canvas"), {
+        dataUrl: "Build/DELTATRAVELER.data.unityweb",
+        frameworkUrl: "Build/DELTATRAVELER.framework.js.unityweb",
+        codeUrl: "Build/DELTATRAVELER.wasm.unityweb",
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: "RynoGG",
+        productName: "DELTATRAVELER",
+        productVersion: "3.0.13.0114",
+        // matchWebGLToCanvasSize: false, // Uncomment this to separately control WebGL canvas render size and DOM element size.
+        // devicePixelRatio: 1, // Uncomment this to override low DPI rendering on high DPI displays.
+      });
+    </script>
+  </body>
+</html>
