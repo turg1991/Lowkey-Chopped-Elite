@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Hole.io</title>
+  <script src="UnityProgress.js"></script>
+  <script src="holeUnityLoader.js"></script>
+  <style>
+    html, body { margin: 0; padding: 0; background: rgb(35, 31, 32); overflow: hidden; height: 100%; width: 100%; }
+    #gameContainer { width: 100vw; height: 100vh; }
+  </style>
+</head>
+<body>
+  <div class="webgl-content">
+    <div id="gameContainer"></div>
+  </div>
+  <script>
+    var gameInstance = UnityLoader.instantiate("gameContainer", "Hole.json", {onProgress: UnityProgress, Module:{onRuntimeInitialized: function() {UnityProgress(gameInstance, "complete")}}});
+  </script>
+</body>
+</html>
